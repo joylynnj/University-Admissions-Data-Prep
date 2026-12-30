@@ -16,7 +16,7 @@ Admissions teams need reliable data to forecast enrollment yield. This pipeline 
 
 ## Files
 - `university_data_prep.ipynb` — Full Python data cleaning and feature engineering notebook
-- `university_data_methodology.pdf` — Variable-by-variable methodology report and documentation *(remove this line if you didn't upload the PDF)*
+- `university_data_methodology.pdf` — Variable-by-variable methodology report and documentation
 
 ## Tech Stack
 - **Python 3.13** (`pandas`)
